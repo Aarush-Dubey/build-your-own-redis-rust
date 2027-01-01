@@ -1,0 +1,3 @@
+#!/bin/sh
+# Local stage runner. Run ./stage for help.
+exec python3 -B "$(dirname "$0")/guide/tester/cli.py" "$@"
